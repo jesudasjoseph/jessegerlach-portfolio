@@ -1,0 +1,65 @@
+[
+  {
+    "id": 0,
+    "author": "Gregio",
+    "price": "$1,000 - $2,500",
+    "content": "Jesse was amazing! His writing is top notch, and thoroughly devotes himself to the projects he is working on. He delivered each milestone on time, many ahead of time with few or no changes needed. He is a true professional. I will hire him again, no doubt.",
+    "rating": 5
+  },
+  {
+    "id": 1,
+    "author": "Boris Valenzu",
+    "price": "$200 - $400",
+    "content": "Working with Jesse has been a pure pleasure! I'm sad it's over, but it's only goodbye! I can assure you that this is the person who will be writing my next plots. If you're looking for someone to help you put the plot of a series or a book down on paper, go for Jesse! You won't regret it, really! Many thanks to you Jesse, and see you soon!",
+    "rating": 5
+  },
+  {
+    "id": 2,
+    "author": "Boris Valenzu",
+    "price": "$200 - $400",
+    "content": "Due to a lack of communication on my part, Jesse had to rework almost all of his plot (it was out of genre, but nonetheless magnificent), and he did it quickly, efficiently and without extra cost. Once that was done, he continued to add content according to my requests, finally achieving a perfect plot. Jesse is simply the best at what he does, and has incredible work values. What's more, he's always positive, always eager for feedback, and always gives his best.",
+    "rating": 5
+  },
+  {
+    "id": 3,
+    "author": "Underawildsky",
+    "price": "$200 - $400",
+    "content": "Jesse put a lot of thought and effort into my fantasy outline with character profiles and worldbuilding and it shows! Outstanding communication and an eagerness to create what I wanted. 5 star seller!",
+    "rating": 5
+  },
+  {
+    "id": 4,
+    "author": "Verity Video Ads",
+    "price": "$400 - $600",
+    "content": "Jesse is a highly regarded member of our team who consistently delivers work that fulfills our standards. In addition, Jesse offers constructive feedback on how to enhance a book's quality. We would gladly entrust him with additional projects in the future.",
+    "rating": 5
+  },
+  {
+    "id": 5,
+    "author": "Eclair",
+    "price": "$200 - $400",
+    "content": "Jesse is a freaking blessing! He helped me fix an outline for a pirate series, and it is 100 times better because of him! His mind is brilliant! He is always so enthusiastic when it comes ideas, it makes me feel so good about my own story! He's honest when he feels something won't work too. 10/10!",
+    "rating": 5
+  },
+  {
+    "id": 6,
+    "author": "Dianne H",
+    "price": "$100 - $200",
+    "content": "This was my fourth and final outline for the series with Jesse. I can't say enough good things about him. The professional outline I received, his responsiveness, his willingness to answer all my questions/suggestions; it was all a first - class experience. I highly recommend Jesse if you need an outline!",
+    "rating": 5
+  },
+  {
+    "id": 7,
+    "author": "Dianne H",
+    "price": "$100 - $200",
+    "content": "Jesse and I work together so well it's as if we share the same brain! He takes my my ideas and magically weaves them together into an unbelievable outline as if reading my mind. We have finished three outlines and I will be using his services for as long as he continues to provide them. Easy to work with, stunning ideas and suggestions and the level of professionalism is refreshing!",
+    "rating": 5
+  },
+  {
+    "id": 8,
+    "author": "Adam Hooker",
+    "price": "$100 - $200",
+    "content": "Always excellent work. Jesse has a fantastic grasp on storytelling and time again saves me from hours (days) of work. He is my go to guy for any outlining!",
+    "rating": 5
+  }
+]

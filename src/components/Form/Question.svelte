@@ -5,7 +5,7 @@
     Question,
     RadioQuestion,
     TextQuestion,
-  } from './config'
+  } from './declarations'
   import TextArea from './TextArea.svelte'
 
   let {

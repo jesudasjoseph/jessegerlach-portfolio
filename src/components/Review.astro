@@ -1,0 +1,23 @@
+---
+import { type CollectionEntry } from 'astro:content';
+
+interface Props {
+  review: CollectionEntry<"review">;
+}
+
+
+const { review } = Astro.props
+
+---
+
+<div class="relative">
+    <div class="text-7xl absolute -rotate-6">"</div>
+    <p class="text-4xl p-12 pb-8">
+        {review.data.content}
+    </p>
+    <div class="text-7xl absolute right-0 bottom-0 rotate-6">"</div>
+</div>
+<div class="text-4xl ml-24 flex justify-between">
+    <div>- {review.data.author}  <b class="text-2xl ml-6">{review.data.price}</b></div>
+    <div><b>{review.data.rating}</b> Stars</div>
+</div>

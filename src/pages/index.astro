@@ -13,6 +13,11 @@ import TheSoundShaperSeries2Cover from '../images/books/TheSoundShaperSeries-The
 import TheSoundShaperSeries1Cover from '../images/books/TheSoundShaperSeries-TrialOfTheAncients-cover.png'
 import TheSoundShaperSeries0Cover from '../images/books/TheSoundShaperSeries-ProjectExodus-cover.png'
 import ContactForm from '../components/ContactForm.svelte'
+import { getCollection } from 'astro:content'
+import Review from '../components/Review.astro'
+
+
+const reviews = await getCollection("review");
 ---
 
 <Page title="Jesse Gerlach">
@@ -44,6 +49,8 @@ import ContactForm from '../components/ContactForm.svelte'
         </a>
       </p>
     </div>
+
+    <Review review={reviews[0]} />
 
     <div class="h-screen/2 py-30 text-xl">
       <img

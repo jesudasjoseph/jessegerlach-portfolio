@@ -1,0 +1,29 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import Page from '../../layouts/Page.astro';
+
+
+export async function getStaticPaths() {
+  const reviews = await getCollection("review");
+  return reviews.map((review) => ({
+    params: { id: review.id },
+    props: { review },
+  }));
+}
+
+interface Props {
+  review: CollectionEntry<"review">;
+}
+
+
+const {review} = Astro.props
+
+---
+
+<Page>
+    <main class="p-4 lg:max-w-3xl lg:mx-auto">
+        <h1 class="sr-only">Review {review.data.id}</h1>
+        <h2 class="flex justify-between text-4xl"><span>{review.data.author}</span><span class="text-2xl">{review.data.price}</span></h2>
+        <p class="text-xl">{review.data.content}</p>
+    </main>
+</Page>
