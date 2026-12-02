@@ -14,10 +14,9 @@ import TheSoundShaperSeries1Cover from '../images/books/TheSoundShaperSeries-Tri
 import TheSoundShaperSeries0Cover from '../images/books/TheSoundShaperSeries-ProjectExodus-cover.png'
 import ContactForm from '../components/ContactForm.svelte'
 import { getCollection } from 'astro:content'
-import Review from '../components/Review.astro'
+import Reviews from '../components/Reviews.svelte'
 
-
-const reviews = await getCollection("review");
+const reviews = await getCollection('review')
 ---
 
 <Page title="Jesse Gerlach">
@@ -49,9 +48,9 @@ const reviews = await getCollection("review");
         </a>
       </p>
     </div>
-
-    <Review review={reviews[0]} />
-
+    <div class="h-screen flex flex-col justify-center">
+      <Reviews initialReview={reviews[0]} client:load />
+    </div>
     <div class="h-screen/2 py-30 text-xl">
       <img
         src={Profile.src}
